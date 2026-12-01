@@ -1,0 +1,5 @@
+PASS: exact power-trial staircase audit (quotient/cubic algebra, continuous-threshold monotonicity, d>=7 uniform factors, d=5,6 seed boxes, and strict handoff/wall ledger).
+global monotonicity certificate: 81 positive shifted coefficients; constant coefficient 1856
+uniform endpoint lower product: 21/20
+seed endpoint lower products: d=5: 171/164; d=6: 171/160
+ANALYTIC INPUTS (not formalized here): angular-sector min--max and the established normalization bound D_d>5/2.

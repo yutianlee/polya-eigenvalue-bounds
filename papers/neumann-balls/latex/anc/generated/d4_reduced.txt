@@ -1,0 +1,8 @@
+PASS constants: pi/sqrt(2) source boxes imply all four coarse alpha enclosures.
+PASS low power trials: four exact cube-root boxes give Q4(L_ell)<(7,15,26,39); staircase (1,5,14,30,55) covers [0,38/5], with 55>W4(38/5)=130321/2500 (52.128400000).
+PASS analytic d=4 phase M=2: fourth-derivative/tangent ledger, positive radial factors, and endpoint chord.
+PASS analytic d=4 phase M=3: fourth-derivative/tangent ledger, positive radial factors, and endpoint chord.
+PASS analytic d=4 phase M=4: fourth-derivative/tangent ledger, positive radial factors, and endpoint chord.
+PASS beta d=4: activation and envelope hypotheses hold; the rational-rectangle Psi argument proves strict concavity; endpoints > 1+1/400 (tight lower diagnostics 1.002877567, 1.007488649).
+PASS coverage: [0,38/5] power trials, [38/5,26] normalized phase, [26,42] beta, and [42,infinity) scalar tail have exact joins.
+PASS: complete analytic d=4 reduction audit.

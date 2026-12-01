@@ -1,0 +1,141 @@
+{
+   "sources" : [
+      {
+         "usage" : "toplevel",
+         "filename" : "polya_neumann_balls_arxiv.tex"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/CERTIFICATE_MANIFEST.sha256"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/README.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/certificate_manifest.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/beta_polynomial.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/beta_psi_monotonicity.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/beta_tables.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/d3_layers.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/d4_reduced.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/disk_ritz.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/independent_power_trial_staircase_replay.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/independent_retained_tail_d56_replay.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/independent_uniform_unweighted_bridge_replay.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/independent_wolfram_audit.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/power_trial_staircase.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/retained_tail_d56.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/generated/uniform_unweighted_bridge.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/independent_power_trial_staircase_replay.wls"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/independent_retained_tail_d56_replay.wls"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/independent_uniform_unweighted_bridge_replay.wls"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/independent_wolfram_audit.wls"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/requirements.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/run_all_certificates.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/run_independent_wolfram_audits.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_beta_V_complete_square.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_beta_psi_monotonicity.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_beta_tables.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_d3_layer_certificate.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_d4_reduced_certificate.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_disk_ritz_displayed.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_power_trial_staircase.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_retained_tail_d56.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/verify_uniform_unweighted_bridge.py"
+      }
+   ],
+   "spec_version" : 1,
+   "texlive_version" : "2025",
+   "process" : {
+      "compiler" : "pdflatex"
+   }
+}

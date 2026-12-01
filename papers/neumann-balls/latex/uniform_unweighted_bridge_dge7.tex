@@ -1,0 +1,372 @@
+\section{\texorpdfstring{Uniform finite-level estimate for
+\(d\ge7\)}{Uniform finite-level estimate for d>=7}}
+\label{supp:aggregate-estimate}
+
+For \(d\ge7\), write \(I_M:=I_{d,M}\), where \(I_{d,M}\) is defined in
+\eqref{eq:four-layer-bands}; here \(a_d^\ast=4/5\).
+Recall \(\mathcal D_d\), \(r_{d,n}\), \(T_{d,n}\), and \(L_{d,M}\)
+from \eqref{eq:L.2.D} and \eqref{eq:L.2.3}--\eqref{eq:L.2.5}.
+Whenever the first \(M\) terms lie on the positive branch, those definitions
+give
+\begin{equation}
+ L_{d,M}(a)=\mathcal D_d\sum_{n=1}^{M}
+ \left(a^{-1}r_{d,n}^{d-1}
+ -\beta_da^{-3}r_{d,n}^{d-3}\right).
+\label{supp:uniform-active-sum}
+\end{equation}
+
+The exact-arithmetic program identified in the data-availability statement
+verifies the Taylor-model coefficient and remainder lists used below.
+
+\begin{proposition}[Uniform finite-level estimate]
+\label{supp:aggregate-proposition}
+For every integer \(d\ge7\), every \(M\in\{2,3,4\}\), and every
+\(a\in I_M\), the first \(M\) terms lie on the positive branch and
+\[
+ (a\partial_a)^2L_{d,M}(a)<0,
+ \qquad
+ L_{d,M}(a)>1.
+\]
+\end{proposition}
+
+\begin{proof}
+
+\subsection{Exact curvature decomposition}
+
+Set
+\[
+ t=a^{-1/3},\qquad
+ \varepsilon=d^{-1/2},\qquad
+ \delta=\varepsilon^2=d^{-1},
+\]
+and, for each \(n\),
+\begin{equation}
+ z_n=\alpha_nt^2,\qquad h=\frac{t^3}{2}=\frac1{2a},
+ \qquad S_n=z_n+h\varepsilon,
+ \qquad r_n=1-\delta S_n.
+\label{supp:uniform-compact-variables}
+\end{equation}
+We use the componentwise enclosures \eqref{eq:Const.alpha-fine} and the
+rational \(t\)-bands
+\begin{equation}
+\begin{array}{c|c}
+M&\text{rational enclosure of }a^{-1/3}\text{ on }I_M\\ \hline
+2&[9687/10000,10773/10000]\\
+3&[4189/5000,1211/1250]\\
+4&[921/1250,8379/10000].
+\end{array}
+\label{supp:uniform-t-bands}
+\end{equation}
+The comparisons in \eqref{supp:uniform-t-bands} follow by cubing positive
+rationals; the common \(\alpha_n\)-enclosures were proved in
+Section \ref{supp:constant-proofs}.
+
+For \(a\in I_M\) and \(n\le M\), these enclosures give
+\[
+ z_n<\frac{18}{5},\qquad h\varepsilon<\frac14,
+ \qquad 0<\delta S_n<\frac{11}{20}.
+\]
+It follows that \(r_n>9/20\).  On the other hand,
+\[
+ \frac{\sqrt{\beta_d}}a
+ <\frac5{8\sqrt6}<\frac{25}{96}<\frac9{20}.
+\]
+Thus every term in \eqref{supp:uniform-active-sum} remains on its positive
+branch throughout its assigned interval.
+
+Put
+\[
+ \Theta=a\partial_a,\qquad
+ w=\frac23z+h\varepsilon,\qquad
+ v=\frac49z+h\varepsilon,\qquad r=1-\delta S.
+\]
+Direct differentiation gives the exact identity
+\begin{equation}
+ \frac{\Theta^2(a^{-m}r^{d-c})}{a^{-m}r^{d-c}}
+ =A_{m,c},
+ \qquad
+ A_{m,c}=m^2-(1-c\delta)\frac{2mw+v}{r}
+ +(1-c\delta)(1-(c+1)\delta)\frac{w^2}{r^2}.
+\label{supp:uniform-curvature-identity}
+\end{equation}
+Let
+\[
+ A_m^0=(w-m)^2-v.
+\]
+Then
+\begin{equation}
+ A_{m,c}=A_m^0+\delta B_{m,c},
+\label{supp:uniform-A-decomposition}
+\end{equation}
+where
+\begin{equation}
+ B_{m,c}=-\frac{(2mw+v)(S-c)}r
+ +\frac{w^2\{2S-(2c+1)+\delta(c(c+1)-S^2)\}}{r^2}.
+\label{supp:uniform-B-formula}
+\end{equation}
+
+For \(\delta>0\), define
+\[
+ \eta_c(\delta,S)
+ =\frac{(1-c\delta)\log(1-\delta S)+\delta S}{\delta^2},
+ \qquad
+ \eta_c(0,S)=cS-\frac{S^2}{2}.
+\]
+Then \(r^{d-c}=e^{-S}e^{\delta\eta_c}\).  Similarly, write
+\[
+ (1-\delta)(1-2\delta)(1-3\delta)=e^{\delta\ell(\delta)},
+\]
+where
+\[
+ \ell(\delta)=
+ \frac{\log(1-\delta)+\log(1-2\delta)+\log(1-3\delta)}{\delta},
+ \qquad \ell(0)=-6.
+\]
+With
+\[
+ \phi(y)=\begin{cases}(e^y-1)/y,&y\ne0,\\1,&y=0,\end{cases}
+ \qquad
+ \lambda_1=\eta_1,\qquad \lambda_3=\eta_3+\ell,
+\]
+put
+\begin{equation}
+ Q_{1}=\lambda_1\phi(\delta\lambda_1)A_1^0
+ +e^{\delta\lambda_1}B_{1,1},
+ \qquad
+ Q_{3}=\lambda_3\phi(\delta\lambda_3)A_3^0
+ +e^{\delta\lambda_3}B_{3,3}.
+\label{supp:uniform-Q-formulas}
+\end{equation}
+Equations \eqref{supp:uniform-active-sum}--
+\eqref{supp:uniform-Q-formulas} yield
+\begin{equation}
+ \frac{\Theta^2L_{d,M}}{\mathcal D_d}
+ =\widetilde C_M+\delta R_M,
+\label{supp:uniform-curvature-decomposition}
+\end{equation}
+where
+\begin{align}
+ \widetilde C_M
+ &=\sum_{n=1}^{M}e^{-S_n}
+ \left(a^{-1}A_{1,n}^0-\frac{a^{-3}}{24}A_{3,n}^0\right),
+\label{supp:uniform-tilted-profile}\\
+ R_M
+ &=\sum_{n=1}^{M}e^{-S_n}
+ \left(a^{-1}Q_{1,n}-\frac{a^{-3}}{24}Q_{3,n}\right).
+\label{supp:uniform-remainder}
+\end{align}
+The correction in \eqref{supp:uniform-curvature-decomposition} is
+\(\delta R_M\), not \(\varepsilon R_M\); retaining the common tilt
+\(e^{-h\varepsilon}\) in \(\widetilde C_M\) removes the apparent
+first-order term.
+
+To make the profile explicit, set \(x=h\varepsilon\),
+\(w_{0,n}=2z_n/3\), and \(q=1/(24a^2)\).  Then
+\begin{equation}
+ \widetilde C_M=e^{-x}
+ \bigl(C_{0,M}+C_{1,M}x+C_{2,M}x^2\bigr),
+\label{supp:uniform-tilted-quadratic}
+\end{equation}
+where
+\begin{align*}
+ C_{0,M}
+ &=\sum_{n=1}^{M}\frac{e^{-z_n}}a
+ \left[(w_{0,n}-1)^2-\frac49z_n
+ -q\left((w_{0,n}-3)^2-\frac49z_n\right)\right],\\
+ C_{1,M}
+ &=\sum_{n=1}^{M}\frac{e^{-z_n}}a
+ \left[(2w_{0,n}-3)-q(2w_{0,n}-7)\right],\\
+ C_{2,M}
+ &=\sum_{n=1}^{M}\frac{e^{-z_n}}a(1-q).
+\end{align*}
+In particular,
+\begin{equation}
+ \partial_x\widetilde C_M=e^{-x}D_M,
+ \qquad
+ D_M=(C_{1,M}-C_{0,M})
+ +(2C_{2,M}-C_{1,M})x-C_{2,M}x^2.
+\label{supp:uniform-tilt-derivative}
+\end{equation}
+
+\subsection{Uniform rational bounds}
+
+On each rational rectangle write
+\[
+ t=t_0+t_1\xi,\qquad
+ \varepsilon=\varepsilon_0+\varepsilon_1\nu,
+ \qquad |\xi|,|\nu|\le1.
+\]
+A Taylor model consists of a rational polynomial
+\(P(\xi,\nu)\), of the stated degree in each variable, and a rational
+remainder interval.  Products are truncated coordinatewise; discarded
+coefficients are added to the remainder using
+\[
+ |P(\xi,\nu)|\le |p_{00}|+
+ \sum_{(i,j)\ne(0,0)}|p_{ij}|.
+\]
+The reciprocal is expanded to degree ten by the geometric series.
+For an exponential, write \(Y=c+y\), expand \(e^y\) to degree ten, and
+bound its remainder by \(e^\rho\rho^{11}/11!\), where
+\(|y|\le\rho\).  This is multiplied by an upper enclosure for \(e^c\),
+obtained from a degree-forty Taylor sum with a Lagrange remainder whose
+factor \(e^{|c|}\) is bounded by a geometric majorant.  The corresponding
+degree-ten remainder for \(\phi(y)\) is
+\(e^\rho\rho^{11}/12!\).
+
+The logarithmic terms use the one-sided expansions
+\[
+ \eta_c=cS-(1-c\delta)
+ \sum_{k=2}^{10}\frac{\delta^{k-2}S^k}{k}+E_{\eta},
+ \qquad
+ -\frac{S_+^2u_+^9}{11(1-u_+)}\le E_{\eta}\le0,
+\]
+where \(S\le S_+\), \(\delta S\le u_+<1\), and
+\(c\delta\le3(189/500)^2<1\).  For \(\ell\), with
+\(\delta_+\le(189/500)^2\) and \(3\delta_+<1\), use
+\[
+ \ell=-\sum_{j=1}^{3}\sum_{k=1}^{10}
+ \frac{j^k\delta^{k-1}}k+E_{\ell},
+ \qquad
+ -\sum_{j=1}^{3}\frac{j(j\delta_+)^{10}}
+ {11(1-j\delta_+)}\le E_{\ell}\le0.
+\]
+Thus every table entry reduces to exact rational arithmetic.
+
+Let
+\[
+ \bar\varepsilon=\frac{189}{500}>\frac1{\sqrt7}.
+\]
+For \(M=2\), direct bivariate Taylor models of degree six applied to
+\eqref{supp:uniform-tilted-quadratic} give
+\begin{equation}
+\begin{array}{c|c|c}
+M&t\text{-interval}&\widetilde C_M<\\ \hline
+2&[9687/10000,10001/10000]&-1/5\\
+2&[9999/10000,10773/10000]&-1/5.
+\end{array}
+\label{supp:uniform-profile-M2}
+\end{equation}
+Both rows hold for \(0\le\varepsilon\le\bar\varepsilon\), and their
+overlap covers the entire \(M=2\) interval.
+
+For \(M=3,4\), we have
+\[
+ C_{0,M}=\Theta^2\sum_{n=1}^{M}
+ \left(a^{-1}-\frac{a^{-3}}{24}\right)e^{-z_n}.
+\]
+If
+\[
+ P_m(z)=\left(\frac23z-m\right)^3
+ -\frac43z\left(\frac23z-m\right)+\frac8{27}z,
+\]
+then
+\[
+ \Theta C_{0,M}=\sum_{n=1}^{M}e^{-z_n}
+ \left(a^{-1}P_1(z_n)-\frac{a^{-3}}{24}P_3(z_n)\right).
+\]
+Degree-six Taylor models on the full \(t\)-intervals give
+\begin{equation}
+\begin{array}{c|c|c|c|c|c}
+M&t\text{-interval}&\Theta C_{0,M}>&D_M<&a_*&C_{0,M}(a_*)<\\ \hline
+3&[4189/5000,1211/1250]&1/8&-13/100&17/10&-21/200\\
+4&[921/1250,8379/10000]&7/100&-37/100&5/2&-17/250.
+\end{array}
+\label{supp:uniform-profile-M34}
+\end{equation}
+The first inequality shows that \(C_{0,M}\) increases with \(a\), while
+the second and \eqref{supp:uniform-tilt-derivative} show that the tilt can
+only decrease it.  Hence
+\begin{equation}
+ \widetilde C_2<-\frac15,\qquad
+ \widetilde C_3<-\frac{21}{200},\qquad
+ \widetilde C_4<-\frac{17}{250}.
+\label{supp:uniform-profile-bounds}
+\end{equation}
+
+Applying the same rational Taylor rules to the full sum
+\eqref{supp:uniform-remainder}
+gives
+\begin{equation}
+\begin{array}{c|c|c|c|c}
+M&t\text{-interval}&\varepsilon\text{-interval}
+&\text{degree}&R_M<\\ \hline
+2&[9687/10000,10773/10000]&[0,189/500]&6&1\\
+3&[4189/5000,1807/2000]&[0,189/500]&6&1/2\\
+3&[4517/5000,1211/1250]&[0,1/5]&6&1/2\\
+3&[4517/5000,1211/1250]&[1/5,189/500]&6&1/2\\
+4&[921/1250,4037/5000]&[0,189/500]&6&1/3\\
+4&[8073/10000,8379/10000]&[0,189/500]&8&1/3.
+\end{array}
+\label{supp:uniform-remainder-bounds}
+\end{equation}
+The slight overlaps between adjacent \(t\)-intervals ensure complete
+coverage.  Since an actual dimension \(d\ge7\) satisfies
+\(\delta\le1/7\), equations \eqref{supp:uniform-curvature-decomposition},
+\eqref{supp:uniform-profile-bounds}, and
+\eqref{supp:uniform-remainder-bounds} give
+\begin{equation}
+\begin{aligned}
+ \frac{\Theta^2L_{d,2}}{\mathcal D_d}
+ &<-\frac15+\frac17=-\frac2{35},\\
+ \frac{\Theta^2L_{d,3}}{\mathcal D_d}
+ &<-\frac{21}{200}+\frac1{14}=-\frac{47}{1400},\\
+ \frac{\Theta^2L_{d,4}}{\mathcal D_d}
+ &<-\frac{17}{250}+\frac1{21}=-\frac{107}{5250}.
+\end{aligned}
+\label{supp:uniform-curvature-margins}
+\end{equation}
+Thus \(L_{d,M}\) is strictly concave as a function of \(\log a\) on
+\(I_M\), uniformly for all \(d\ge7\).
+
+\subsection{Endpoint values and conclusion}
+
+The endpoint calculation uses the exact identity
+\begin{equation}
+ \frac{L_{d,M}(a)}{\mathcal D_d}
+ =\sum_{n=1}^{M}e^{-S_n}
+ \left(a^{-1}e^{\delta\eta_{1,n}}
+ -\beta_da^{-3}e^{\delta\eta_{3,n}}\right).
+\label{supp:uniform-value-identity}
+\end{equation}
+The dimension-factor bound \eqref{eq:L.dimension-factor-bounds} gives
+\[
+ \mathcal D_d>\sqrt{2\pi(1+\delta/2)}
+ >\frac{125331}{50000}
+ \left(1+\frac\delta4-\frac{\delta^2}{32}\right),
+\]
+where the second inequality follows from
+\[
+ \left(\frac{125331}{50000}\right)^2
+ <2\frac{3141592}{10^6}<2\pi,
+ \qquad
+ \sqrt{1+y}\ge1+\frac y2-\frac{y^2}{8}
+ \quad(y\ge0).
+\]
+
+Using this lower bound in \eqref{supp:uniform-value-identity}, the exact
+formula for \(\beta_d\), and degree-eight Taylor models gives the following
+four endpoint families:
+\begin{equation}
+\begin{array}{c|c|c|c|c}
+M&a&t\text{-enclosure}&\varepsilon\text{-interval}&L_{d,M}(a)>\\ \hline
+2&4/5&[2693/2500,10773/10000]&[0,1/5]&21/20\\
+2&4/5&[2693/2500,10773/10000]&[1/5,189/500]&101/100\\
+2&11/10&[9687/10000,1211/1250]&[0,189/500]&101/100\\
+3&17/10&[4189/5000,8379/10000]&[0,189/500]&103/100\\
+4&5/2&[921/1250,7369/10000]&[0,189/500]&101/100.
+\end{array}
+\label{supp:uniform-endpoint-bounds}
+\end{equation}
+For each displayed \(t\)-enclosure, direct cubing gives
+\(t_-^3<1/a<t_+^3\).
+The first two rows form a single endpoint family; the split at
+\(\varepsilon=1/5\) is used only to sharpen its lower bound.
+
+At the common interfaces, \eqref{eq:L.2.5} and the activation proved above
+give \(L_{d,M+1}>L_{d,M}\).  Hence the endpoint bounds at \(11/10\) and
+\(17/10\) also supply the left endpoints of the next two intervals.
+Together with \eqref{supp:uniform-endpoint-bounds}, both endpoints of
+\(L_{d,M}\) exceed one on every \(I_M\).  By
+\eqref{supp:uniform-curvature-margins}, \(L_{d,M}\) lies above its endpoint
+chord, proving the proposition.
+\end{proof}

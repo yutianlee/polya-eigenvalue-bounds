@@ -1,0 +1,13 @@
+m=4: G_m <= -42u-6v < 0; charge residuals=(1272813/1562500,166971/15625000); PASS
+m=5: G_m <= -53u-4v < 0; charge residuals=(86471/312500,5513263/7500000); PASS
+m=6: G_m <= -64u-8v < 0; charge residuals=(248874979/312500000,31942364911/46875000000); PASS
+m=7: G_m <= -76u-10v < 0; charge residuals=(139665964279/320000000000,99536054913959/1440000000000000); PASS
+m=8: G_m <= -87u-10v < 0; charge residuals=(9997513789431/16777216000000,593218370689757432806787/3072000000000000000000000); PASS
+d=5, a=3: Q>7/10, Psi<11/100; PASS
+d=6, a=3: Q>3/4, Psi<1/12; PASS
+d=5, a=5: Q>1, Psi<103/100; PASS
+d=6, a=5: Q>1, Psi<103/100; PASS
+d=7, a=5: Q>1, Psi<103/100; PASS
+d=8, a=5: Q>1, Psi<103/100; PASS
+d=9, a=5: Q>1, Psi<103/100; PASS
+PASS: beta-curvature monotonicity and all 7 endpoint substitutions are valid.

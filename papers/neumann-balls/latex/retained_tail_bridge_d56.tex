@@ -1,0 +1,221 @@
+\section{Weighted finite-level estimate in dimensions five and six}
+
+\begin{proposition}[Weighted finite-level estimate in dimensions five and six]
+\label{supp:d56-estimate}
+For \(d\in\{5,6\}\), \(M\in\{2,3,4\}\), and
+\(a\in I_{d,M}\) from \eqref{eq:four-layer-bands},
+every retained level \(n\le M\) is active and
+\[
+ \widehat L_{d,M}(a)>1,
+ \qquad
+ (a\partial_a)^2\widehat L_{d,M}(a)<0.
+\]
+Thus \(\widehat L_{d,M}\) is strictly concave as a function of
+\(\log a\) on each interval \(I_{d,M}\).
+\end{proposition}
+
+\begin{proof}
+We use the retained weights defined in \eqref{eq:L.retained-definition}.
+Let \(\bar\alpha_n\) be the upper endpoint for \(\alpha_n\) in
+\eqref{eq:Const.alpha-fine}.  The rational upper bounds
+\[
+\begin{array}{c|ccccc}
+ a&4/5&41/50&11/10&17/10&5/2\\ \hline
+ 10^6\tau_a&1077218&1068388&968730&837884&736807
+\end{array}
+\]
+satisfy \(a^{-1/3}<\tau_a\) by cubing positive rationals.  In particular,
+\[
+ \bar\alpha_2\tau_{4/5}^2<\frac{18}{5},\qquad
+ \bar\alpha_3\tau_{11/10}^2<\frac{18}{5},\qquad
+ \bar\alpha_4\tau_{17/10}^2<\frac{18}{5}.
+\]
+Since \(\alpha_n\) increases with \(n\) and \(a^{-2/3}\) decreases with
+\(a\), it suffices in each band to use its largest retained level at the
+left endpoint.
+Since \(a\ge4/5\) and \(d\ge5\),
+\[
+ \frac1{2a\sqrt d}<\frac7{25},
+ \qquad
+ r_{d,n}(a)
+ =1-\frac1d\left(\frac{\alpha_n}{a^{2/3}}
+                 +\frac1{2a\sqrt d}\right)
+ >\frac{28}{125}.
+\]
+Moreover
+\[
+ \frac{\sqrt{\beta_d}}a<\frac7{50};
+\]
+the largest square on the left is
+\(125/6912<(7/50)^2\), at \((d,a)=(6,4/5)\).
+Thus \(r_{d,n}>\sqrt{\beta_d}/a\) throughout each interval, so
+all retained terms are on their smooth positive branch before
+differentiation.
+
+Put
+\[
+ t=a^{-1/3},\qquad c_n=\frac{\alpha_n}{d},\qquad
+ e_d=\frac1{2d^{3/2}},\qquad p_n(t)=1-c_nt^2-e_dt^3.
+\]
+On an active interval,
+\[
+ \widehat L_{d,M}(a)=\mathcal D_d\widehat F_{d,M}(t),
+\]
+where
+\[
+ \widehat F_{d,M}(t)
+ =t^3\sum_{n=1}^{M}\omega_{M,n}p_n(t)^{d-1}
+ -\beta_dt^9\sum_{n=1}^{M}\omega_{M,n}p_n(t)^{d-3}.
+\]
+Write \(\Theta=a\partial_a=-(t/3)\partial_t\).  To bound
+\(\Theta^2\widehat F_{d,M}\), let \(\alpha_n^-\) and \(\alpha_n^+\)
+denote the endpoints in \eqref{eq:Const.alpha-coarse}, and use
+\[
+\begin{array}{c|cc}
+ d&10^5e_d^-&10^5e_d^+\\ \hline
+ 5&4472&4473\\
+ 6&3402&3403
+\end{array}.
+\]
+The relevant \(t\)-intervals are contained in the following six rational
+intervals:
+\[
+\begin{array}{c|ccc}
+ &M=2&M=3&M=4\\ \hline
+ d=5&[121/125,1069/1000]&[837/1000,970/1000]
+     &[736/1000,839/1000]\\
+ d=6&[121/125,1078/1000]&[837/1000,970/1000]
+     &[736/1000,839/1000].
+\end{array}
+\]
+These enclosures follow by cubing or squaring positive rationals.
+
+We choose one-sided endpoint bounds according to coefficient sign only after
+forming each full weighted power sum.  For \(0\le p\le j\), set
+\[
+ S_{p,d,M}^{\pm}
+ =\sum_{n=1}^{M}\omega_{M,n}
+   \left(\frac{\alpha_n^\pm}{d}\right)^p,
+ \qquad
+ E_{j,p}^{\pm}=(e_d^\pm)^{j-p}S_{p,d,M}^{\pm}.
+\]
+In particular,
+\((S_{0,d,2},S_{0,d,3},S_{0,d,4})=(2,5/2,9/2)\).
+For a scalar \(\sigma\), define
+\[
+ \mathcal A(\sigma;X^-,X^+)
+ =\begin{cases}
+   \sigma X^+,&\sigma\ge0,\\
+   \sigma X^-,&\sigma<0.
+  \end{cases}
+\]
+Expanding \(p_n(t)^r\) and collecting the weighted sums gives the
+coefficientwise rational majorant
+\[
+\begin{aligned}
+ U_{d,M}(t)={}&
+ \sum_{j=0}^{d-1}\sum_{p=0}^{j}
+ \frac{(3+3j-p)^2}{9}\,
+ \mathcal A\left(
+  (-1)^j\binom{d-1}{j}\binom jp;
+  E_{j,p}^-,E_{j,p}^+
+ \right)t^{3+3j-p}\\
+ &+\sum_{j=0}^{d-3}\sum_{p=0}^{j}
+ \frac{(9+3j-p)^2}{9}\,
+ \mathcal A\left(
+  -\beta_d(-1)^j\binom{d-3}{j}\binom jp;
+  E_{j,p}^-,E_{j,p}^+
+ \right)t^{9+3j-p},
+\end{aligned}
+\]
+for which \(\Theta^2\widehat F_{d,M}(t)\le U_{d,M}(t)\).
+For each of the six rational intervals \([\ell,u]\), set
+\(m=(\ell+u)/2\), \(h=(u-\ell)/2\), and write
+\[
+ U_{d,M}(m+h\xi)=\sum_{j=0}^{3d}q_j\xi^j,
+ \qquad R_{d,M}=\sum_{j=1}^{3d}|q_j|.
+\]
+Exact rational cross multiplication in the displayed double sum yields
+\[
+ \max q_0<-\frac{69}{1000},\qquad
+ \max R_{d,M}<\frac{51}{1000},\qquad
+ \max(q_0+R_{d,M})<-\frac9{500};
+\]
+both separate extrema occur in the \((d,M)=(5,4)\) case.  Hence, for
+\(|\xi|\le1\),
+\[
+ \frac{\Theta^2\widehat L_{d,M}}{\mathcal D_d}
+ \le U_{d,M}(m+h\xi)<-\frac9{500}<0.
+\]
+
+For the endpoint checks, supplement the upper constants above with
+\[
+ \mathcal D_5>\frac{26342}{10000},\qquad
+ \mathcal D_6>\frac{26127}{10000},
+ \qquad
+ \bar e_5=\frac{4472136}{10^8},\quad
+ \bar e_6=\frac{3402070}{10^8},
+\]
+and put
+\[
+ \underline r_{d,n}(a)
+ =1-\frac{\bar\alpha_n}{d}\tau_a^2-\frac{\bar e_d}{a}.
+\]
+Direct rational substitution gives \(\underline r_{d,n}>6/25\) and
+\(\beta_d/a^2<1/50\) for every retained radius in the following eight
+independent endpoint checks:
+\[
+\begin{array}{c|c|c|c}
+ d&M&a&\text{lower bound for }\widehat L_{d,M}(a)\\ \hline
+ 5&2&41/50&>201/200\\
+ 5&2&11/10&>21/20\\
+ 5&3&17/10&>26/25\\
+ 5&4&5/2&>26/25\\
+ 6&2&4/5&>101/100\\
+ 6&2&11/10&>21/20\\
+ 6&3&17/10&>103/100\\
+ 6&4&5/2&>26/25.
+\end{array}
+\]
+For example, at the smallest-margin endpoint
+\(\underline r_{5,1}>7433/10000\),
+\(\underline r_{5,2}>443/1250\), and
+\(\beta_5/a^2=20/1681\), so
+\[
+ \frac{26342}{10000}\frac{50}{41}
+ \sum_{\rho\in\{7433/10000,\,443/1250\}}
+ \rho^2\left(\rho^2-\frac{20}{1681}\right)
+ >\frac{201}{200}.
+\]
+The other seven rows use the same lower-radius substitution with the
+appropriate dimension and weights.  The omitted left endpoints follow from
+the nesting in \eqref{eq:L.retained-four}.  Thus both endpoints of every
+interval exceed one.  Strict concavity in \(\log a\) places
+\(\widehat L_{d,M}\) above its endpoint chord, proving the proposition.
+\end{proof}
+
+\paragraph{The exceptional left endpoint in dimension five.}
+The retained-tail estimate does not reach \(a=4/5\) when \(d=5\).
+Here \(\beta_5/a^2=1/80\), and the same rational cubing and squaring
+comparisons give
+\[
+ \mathcal D_5<\frac{32929}{12500},\qquad
+ r_1<\frac{73863}{10^5},\qquad
+ r_2<\frac{34331}{10^5},\qquad
+ r_3<\frac1{10}<\sqrt{\frac1{80}},\qquad r_4<r_3.
+\]
+Thus \(T_{5,3}=T_{5,4}=0\).  Monotonicity of
+\(r^2(r^2-1/80)\) on its positive branch gives
+\begin{equation}
+\begin{aligned}
+ \widehat L_{5,2}(4/5)
+ &=\widehat L_{5,3}(4/5)
+  =\widehat L_{5,4}(4/5)
+  =L_{5,4}(4/5)\\
+ &<\frac{32929}{12500}\frac54
+ \sum_{r\in\{73863/10^5,\,34331/10^5\}}
+ r^2\left(r^2-\frac1{80}\right)
+ <\frac{999}{1000}<1.
+\end{aligned}
+\label{eq:L.d5.no-uniform}
+\end{equation}

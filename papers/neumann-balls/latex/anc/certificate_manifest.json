@@ -1,0 +1,192 @@
+{
+  "arithmetic_policy": "Every acceptance decision uses integer, Fraction, or SymPy exact arithmetic. Printed decimals are diagnostics only.",
+  "artifacts": [
+    {
+      "path": "polya_neumann_balls_arxiv.tex",
+      "sha256": "1d9331d45371bd2cef1771558ff597e4a64e5bd98cceaea744c1f7cbdcebab96"
+    },
+    {
+      "path": "low_frequency_power_trial.tex",
+      "sha256": "61cbc03c70da39af039c1a8a575564f734665a962b333d045b3107a82eec6bf8"
+    },
+    {
+      "path": "retained_tail_bridge_d56.tex",
+      "sha256": "2897f776139184ff079db519139b845cc998e496512a438ceafd43ed0cfdce6f"
+    },
+    {
+      "path": "uniform_unweighted_bridge_dge7.tex",
+      "sha256": "de2abb44668fb9b6aec294fb97427eb6df2748196e227401fef355a02c0948aa"
+    },
+    {
+      "path": "anc/run_all_certificates.py",
+      "sha256": "65d200217bc0f464b9cf2b232c7ccc33479c59585ac4e5ffd62f82038d4b848f"
+    },
+    {
+      "path": "anc/requirements.txt",
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+    },
+    {
+      "path": "anc/README.md",
+      "sha256": "7ac4ede553280b6c432a0c2f8cfe2e5c86bf06ed878a449043cb9e470f5a54c1"
+    },
+    {
+      "path": "anc/run_independent_wolfram_audits.py",
+      "sha256": "38c8cc510cc7651e4d2f11ebc77aaea1b9ac46903839ebf700b26edfb948fbfa"
+    },
+    {
+      "path": "anc/independent_wolfram_audit.wls",
+      "sha256": "5175662d064923388c05bb899549c3617b46fbb0f4b72e5a9696e687a8af6515"
+    },
+    {
+      "path": "anc/generated/independent_wolfram_audit.txt",
+      "sha256": "b06d53de2efb5d3f0895babcbece29a954e578f942ca5b9b4175207fd2bc9b09"
+    },
+    {
+      "path": "anc/independent_power_trial_staircase_replay.wls",
+      "sha256": "c2f392c0165771b5478c1031161e17903198a53a0a44209b97f379610c98b203"
+    },
+    {
+      "path": "anc/generated/independent_power_trial_staircase_replay.txt",
+      "sha256": "d0b502f4a980f9a033fc3b3c31b094def0ea9272b42230570225ffbde320a80f"
+    },
+    {
+      "path": "anc/independent_retained_tail_d56_replay.wls",
+      "sha256": "b924c3a1f3ed9299d6c0a6f36c9bcddf5c1ac8dee47ee2f70e79f681bd446cee"
+    },
+    {
+      "path": "anc/generated/independent_retained_tail_d56_replay.txt",
+      "sha256": "5e973e879aeb69fe936bef5f1d4c662a362d97a6c8d26af6f6af00ed7402fe0b"
+    },
+    {
+      "path": "anc/independent_uniform_unweighted_bridge_replay.wls",
+      "sha256": "1b70f268d4f62af9d2c731ebfdb8fddae62159ca0a0ba887109b17b4ea9721d6"
+    },
+    {
+      "path": "anc/generated/independent_uniform_unweighted_bridge_replay.txt",
+      "sha256": "107d986635c1daf255b4feed5cf8153d3b1dff567ad819b42552814b7948ce04"
+    }
+  ],
+  "certificates": [
+    {
+      "claims": [
+        "S.2 displayed exact disk Rayleigh--Ritz determinant inequalities"
+      ],
+      "command": "python anc/verify_disk_ritz_displayed.py",
+      "id": "disk_ritz",
+      "logical_status": "displayed_exact_verification_audit",
+      "output": "anc/generated/disk_ritz.txt",
+      "output_sha256": "0954260e045733431b4913063febe67e93a3e14fde7a48c0ba8952cc7a8f6810",
+      "script": "anc/verify_disk_ritz_displayed.py",
+      "script_sha256": "d68e23c9e06142dcf8d7c5c0d76f6c48df67cedf449f26cdaaab925d0fe2e562"
+    },
+    {
+      "claims": [
+        "three-dimensional rational-calculus finite-layer proof on 5 <= x <= 14"
+      ],
+      "command": "python anc/verify_d3_layer_certificate.py",
+      "id": "d3_layers",
+      "logical_status": "independent_analytic_audit",
+      "output": "anc/generated/d3_layers.txt",
+      "output_sha256": "06dc7ff9bee6edf206b18529c80a9627b60d7b2426e5b4b62de28748a322891a",
+      "script": "anc/verify_d3_layer_certificate.py",
+      "script_sha256": "266f1e4413569e22b23cb66c544bfcc382c971ec39df7f53f432c5edad97a3bc"
+    },
+    {
+      "claims": [
+        "four-dimensional power-trial staircase, rational-calculus phase, analytic beta, and handoff proof"
+      ],
+      "command": "python anc/verify_d4_reduced_certificate.py",
+      "id": "d4_reduced",
+      "logical_status": "independent_analytic_audit",
+      "output": "anc/generated/d4_reduced.txt",
+      "output_sha256": "8d7261fafae4616255d179dbe28027cd394f7df551d4c2e8ce6a952e383cc349",
+      "script": "anc/verify_d4_reduced_certificate.py",
+      "script_sha256": "7cb628a19b0e5329c6d689c4e76e75441e272dd0c74f2fa73d9f6596ffa3fe6d"
+    },
+    {
+      "claims": [
+        "active power-trial proof of the d >= 5 low-frequency variational estimate",
+        "monotonicity of the continuous threshold ratio and uniform/seed endpoint factors",
+        "strict threshold ownership and handoff obligations"
+      ],
+      "command": "python anc/verify_power_trial_staircase.py",
+      "id": "power_trial_staircase",
+      "logical_status": "independent_analytic_audit",
+      "output": "anc/generated/power_trial_staircase.txt",
+      "output_sha256": "71c08d47ca6301e72d2c7b428031d7b2bc54cfc92746119df98a7d2a2701c218",
+      "script": "anc/verify_power_trial_staircase.py",
+      "script_sha256": "6b667dd887e6a3febddd4a025d892eda3b55b2ed5d3e478ff570ee2d11915536"
+    },
+    {
+      "claims": [
+        "active correlated retained-tail bridge in dimensions d = 5,6",
+        "six rational curvature intervals, eight independent endpoints, inherited joins, and the exceptional d=5 left endpoint"
+      ],
+      "command": "python anc/verify_retained_tail_d56.py",
+      "id": "retained_tail_d56",
+      "logical_status": "independent_analytic_audit",
+      "output": "anc/generated/retained_tail_d56.txt",
+      "output_sha256": "f4fd23e9cef8c99816818fe4282b9575fe3e8b63699e747c9d39422cfa01aa3f",
+      "script": "anc/verify_retained_tail_d56.py",
+      "script_sha256": "db5e88f53fbcf8a6f92f1665dc4bbded7807c8e5166aa70d9922891a3e7e4a8a"
+    },
+    {
+      "claims": [
+        "active uniform unweighted three-band bridge for every integer d >= 7",
+        "exact bivariate Taylor-model bounds for limiting profiles, finite-d remainders, activation, and endpoint families"
+      ],
+      "command": "python anc/verify_uniform_unweighted_bridge.py",
+      "id": "uniform_unweighted_bridge",
+      "logical_status": "theorem_critical_certificate",
+      "output": "anc/generated/uniform_unweighted_bridge.txt",
+      "output_sha256": "d384bd333d9626479f6f320916b002d99807853880c52dca9726d6209cec90a7",
+      "script": "anc/verify_uniform_unweighted_bridge.py",
+      "script_sha256": "5bb03ae5ed8da9c82b3f89bdc764278f4e0b1052875a47e640810d5e22f663bd"
+    },
+    {
+      "claims": [
+        "analytic complete-square convexity proof for the fixed beta polynomial"
+      ],
+      "command": "python anc/verify_beta_V_complete_square.py",
+      "id": "beta_polynomial",
+      "logical_status": "independent_analytic_audit",
+      "output": "anc/generated/beta_polynomial.txt",
+      "output_sha256": "fb171bbbd31ae405f0edec30ddf7ab968f0faeb926dd914e8e8c480d44ac434e",
+      "script": "anc/verify_beta_V_complete_square.py",
+      "script_sha256": "4bdd4e523067a859caad696c0e40938b9f7e2ce185e4ef87e9b51767dadc069c"
+    },
+    {
+      "claims": [
+        "analytic beta-curvature monotonicity and seven rational point substitutions"
+      ],
+      "command": "python anc/verify_beta_psi_monotonicity.py",
+      "id": "beta_psi_monotonicity",
+      "logical_status": "independent_analytic_audit",
+      "output": "anc/generated/beta_psi_monotonicity.txt",
+      "output_sha256": "426160c0ae0dc8e07fb562c1ed8dae51e3b28fa8f3903acfb261204e865f2859",
+      "script": "anc/verify_beta_psi_monotonicity.py",
+      "script_sha256": "f6566abfcfce6f4522395dd233b175e7de3ef7c7fed0f2a837bc4aba9f091bda"
+    },
+    {
+      "claims": [
+        "displayed analytic beta endpoint substitutions for 5 <= d <= 9"
+      ],
+      "command": "python anc/verify_beta_tables.py",
+      "id": "beta_tables",
+      "logical_status": "independent_analytic_audit",
+      "output": "anc/generated/beta_tables.txt",
+      "output_sha256": "ec108d8264c929e842b0cf6a04fcf8ebd5e414df74ccb1a4ba561af939140e21",
+      "script": "anc/verify_beta_tables.py",
+      "script_sha256": "4fec7fdf369bca591f0cf6725d3d85facd3193c6f1a2aeb65ecf253d7e5a0d72"
+    }
+  ],
+  "displayed_exact_verification_audit_count": 1,
+  "independent_analytic_audit_count": 7,
+  "independent_wolfram_replay_count": 4,
+  "python_requirement": ">=3.11",
+  "python_runtime": "3.14.4",
+  "schema": 1,
+  "sympy_requirement": "==1.14.0",
+  "sympy_runtime": "1.14.0",
+  "theorem_critical_certificate_count": 1
+}

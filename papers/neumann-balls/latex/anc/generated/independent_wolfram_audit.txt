@@ -1,0 +1,2 @@
+LOWDIM exact Resolve results: {True, True, True, True, True, True}
+PASS: independent Wolfram exact audit of the analytic d=3/d=4 polynomial signs and the fixed beta certificate.

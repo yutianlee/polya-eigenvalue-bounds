@@ -1,0 +1,8 @@
+PASS quotient: radial integrals, Rayleigh identity, stationary cubic, and uniqueness of its positive root.
+PASS Airy-scale trial: Q_d(L) <= L+3(L/2)^(2/3).
+PASS monotonicity: exact real quantifier elimination proves the power-trial staircase ratio is strictly decreasing for d>=5, m>=1.
+PASS d>=7 milestone: s>63d/100; the 451/1000 log envelope has the displayed positive shifted cubic; K/sqrt(L)>25/16, rho>8/5, (L/Q)^(d/2)>21/50, and the product is 21/20>1.
+PASS seed d=5: s in (3097/1000,31/10), milestone product > 171/164 (exact lower product 2252241/2050000).
+PASS seed d=6: s in (3729/1000,15/4), milestone product > 171/160 (exact lower product 4467717/4000000).
+PASS ownership: strict Rayleigh walls include equality, and M=floor(mu)>mu-1 gives the terminal comparison.
+PASS: independent power-trial staircase Wolfram replay.

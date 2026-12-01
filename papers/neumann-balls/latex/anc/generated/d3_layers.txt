@@ -1,0 +1,6 @@
+PASS: exact Machin, sqrt(3), e_3, D_3, and alpha_n enclosures.
+PASS: exact t-box inclusions, contiguous coverage, and layer positivity.
+PASS analytic d=3 M=2: coefficient domination, strict convexity/tangent signs, and positive endpoint reserve.
+PASS analytic d=3 M=3: coefficient domination, strict convexity/tangent signs, and positive endpoint reserve.
+PASS analytic d=3 M=4: coefficient domination, strict convexity/tangent signs, and positive endpoint reserve.
+PASS: complete analytic d=3 finite-layer audit on 5 <= x <= 14.

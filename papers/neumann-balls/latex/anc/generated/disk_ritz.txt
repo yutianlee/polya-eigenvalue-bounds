@@ -1,0 +1,1 @@
+PASS: reconstructed S.2 disk Ritz matrices, both displayed determinant polynomials, the lambda=32 determinant, all Gram signs, and the exact root comparisons.
