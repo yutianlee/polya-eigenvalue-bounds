@@ -23,3 +23,13 @@ arXiv:2607.25958 (2026)
 [PDF](papers/neumann-balls/paper.pdf) · [LaTeX source](papers/neumann-balls/latex) · [Supporting code and data](papers/neumann-balls/latex/anc) · [arXiv](https://arxiv.org/abs/2607.25958)
 
 Repository files come from the [submitted preprint](https://arxiv.org/abs/2607.25958v3).
+
+## Pólya’s conjecture for Neumann eigenvalues of spherical shells
+
+Yutian Li
+
+arXiv:2610.31464 (2026)
+
+[PDF](papers/neumann-shells/paper.pdf) · [LaTeX source](papers/neumann-shells/latex) · [arXiv](https://arxiv.org/abs/2610.31464)
+
+Repository files come from the [submitted preprint](https://arxiv.org/abs/2610.31464v1).
